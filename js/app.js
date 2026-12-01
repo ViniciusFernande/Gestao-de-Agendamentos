@@ -2910,7 +2910,7 @@ const App = {
             <span class="daily-agenda-item-subject"><i class="fa-solid fa-screwdriver-wrench"></i> ${(ord.subject || '').replace(/^Retorno:\s*/gi, '').trim()}</span>
           </div>
 
-          ${ord.obs ? `<div class="daily-agenda-item-obs"><i class="fa-solid fa-circle-info" style="color:#60a5fa;"></i> Obs: ${ord.obs}</div>` : ''}
+          ${ord.obs ? `<div class="daily-agenda-item-obs"><i class="fa-solid fa-circle-info" style="color:#60a5fa;"></i> Obs: ${this.escapeHtml(ord.obs).replace(/\r?\n/g, '<br>')}</div>` : ''}
         </div>
       `;
     });
