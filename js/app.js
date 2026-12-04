@@ -2114,12 +2114,10 @@ const App = {
     const inputEmail = document.getElementById('survey-recipient-email');
     if (inputEmail) inputEmail.value = '';
 
-    // Resumo do atendimento (template padrão fixo para todos os cards)
-    const defaultSummaryTemplate = "Equipamentos Verificados:\nEquipamentos Arrumados:\nEquipamentos para Garantia:\nEquipamentos S/ Solução:";
-
+    // Resumo do atendimento (vazio por padrão quando não houver resumo salvo)
     const txtSummary = document.getElementById('survey-summary-text');
     if (txtSummary) {
-      txtSummary.value = (sched.surveySummary && sched.surveySummary.trim()) ? sched.surveySummary : defaultSummaryTemplate;
+      txtSummary.value = (sched.surveySummary && sched.surveySummary.trim()) ? sched.surveySummary : '';
     }
 
     // Reset de anexo
